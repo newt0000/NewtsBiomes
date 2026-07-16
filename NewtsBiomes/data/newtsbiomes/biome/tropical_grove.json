@@ -1,0 +1,40 @@
+{
+  "temperature": 0.98,
+  "downfall": 0.9,
+  "has_precipitation": true,
+
+  "effects": {
+    "sky_color": 7907327,
+    "fog_color": 12638463,
+    "water_color": 4445678,
+    "water_fog_color": 270131,
+    "grass_color": 4304186,
+    "foliage_color": 3904328
+  },
+
+  "spawn_settings": {
+    "creature_spawn_probability": 0.1,
+    "spawners": {},
+    "spawn_costs": {}
+  },
+
+  "generation_settings": {
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "newtsbiomes:grove_palms",
+        "newtsbiomes:tropical_ground_cover"
+      ],
+      [],
+      [],
+      []
+    ],
+
+    "carvers": {}
+  }
+}

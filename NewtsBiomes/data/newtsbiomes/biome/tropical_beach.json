@@ -1,0 +1,38 @@
+{
+  "temperature": 1.0,
+  "downfall": 0.8,
+  "has_precipitation": true,
+
+  "effects": {
+    "sky_color": 7907327,
+    "fog_color": 12638463,
+    "water_color": 4445678,
+    "water_fog_color": 270131
+  },
+
+  "spawn_settings": {
+    "creature_spawn_probability": 0.1,
+    "spawners": {},
+    "spawn_costs": {}
+  },
+
+  "generation_settings": {
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "newtsbiomes:tropical_sand_patch",
+        "newtsbiomes:beach_palms"
+      ],
+      [],
+      [],
+      []
+    ],
+
+    "carvers": {}
+  }
+}

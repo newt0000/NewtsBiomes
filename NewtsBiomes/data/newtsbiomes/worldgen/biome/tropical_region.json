@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:multi_noise",
+  "biomes": [
+    {
+      "biome": "newtsbiomes:tropical_shore",
+      "parameters": {
+        "temperature": 1.0,
+        "humidity": 1.0,
+        "continentalness": -0.2,
+        "erosion": 0.0,
+        "weirdness": 0.0,
+        "depth": 0.0,
+        "offset": 0.0
+      }
+    },
+    {
+      "biome": "newtsbiomes:tropical_beach",
+      "parameters": {
+        "temperature": 1.0,
+        "humidity": 1.0,
+        "continentalness": 0.0,
+        "erosion": 0.0,
+        "weirdness": 0.0,
+        "depth": 0.1,
+        "offset": 0.0
+      }
+    },
+    {
+      "biome": "newtsbiomes:tropical_grove",
+      "parameters": {
+        "temperature": 1.0,
+        "humidity": 1.0,
+        "continentalness": 0.4,
+        "erosion": 0.0,
+        "weirdness": 0.0,
+        "depth": 0.2,
+        "offset": 0.0
+      }
+    }
+  ]
+}

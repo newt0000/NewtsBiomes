@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "Newt's Biomes - Custom biome expansion for Minecraft 26.2",
+    "pack_format": 81,
+    "supported_formats": 88,
+    "min_format": 0,
+    "max_format": 255
+  },
+  "features": {
+    "enabled": [
+      "minecraft:minecart_improvements"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "feature": "newtsbiomes:palm_structure",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 35
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:surface_relative_threshold_filter",
+      "height": {
+        "absolute": 4
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

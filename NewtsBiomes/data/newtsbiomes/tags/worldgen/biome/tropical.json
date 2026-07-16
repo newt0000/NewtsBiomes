@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "newtsbiomes:tropical_shore",
+    "newtsbiomes:tropical_beach",
+    "newtsbiomes:tropical_grove"
+  ]
+}
